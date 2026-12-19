@@ -419,3 +419,7 @@ p{text-wrap:pretty}
 .split.rev>.vmedia,.split.rev>.posters{order:2}
 .split.vs{min-height:min(64vh,560px)}
 @media (max-width:760px){.split.rev>.vmedia,.split.rev>.posters{order:0}}
+
+.gal.c4 .ph{aspect-ratio:3/4}
+.gal.c4.stagger>*:nth-child(odd){margin-top:0}
+.gal.c4.stagger>*:nth-child(even){margin-top:clamp(24px,4vw,64px)}
