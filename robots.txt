@@ -1,0 +1,4 @@
+Sitemap: https://www.attin.id/sitemap.xml
+
+User-agent: *
+Disallow:
